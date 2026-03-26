@@ -19,15 +19,15 @@
     "eslint": "8.30.0",
     "eslint-config-next": "13.1.1",
     "ethereum-blockies-base64": "^1.0.2",
-    "ethers": "^5.7.2",
+    "ethers": "^5.8.0",
     "install": "^0.13.0",
-    "next": "13.1.1",
-    "npm": "^9.2.0",
+    "next": "15.5.14",
+    "npm": "^11.12.0",
     "react": "18.2.0",
     "react-datepicker": "^4.8.0",
     "react-dom": "18.2.0",
     "typescript": "4.9.4",
-    "wagmi": "^0.9.6"
+    "wagmi": "^3.6.0"
   },
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.3",
